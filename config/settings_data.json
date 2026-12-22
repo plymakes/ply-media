@@ -1,0 +1,37 @@
+{
+  "current": {
+    "free_shipping_threshold": 35,
+    "delivery_price": 5,
+    "delivery_min_days": 2,
+    "delivery_max_days": 4,
+    "payment_note": "Cash on delivery",
+    "cart_upsell_products": [
+      "loom-soap-dish",
+      "shuttle-toothbrush-case",
+      "tuck-travel-box"
+    ],
+    "whatsapp_number": "",
+    "whatsapp_greeting": "Hello Ply, I'd like to order",
+    "instagram_url": "https://www.instagram.com/plymakes/",
+    "tiktok_url": "",
+    "offer_enabled": true,
+    "offer_title": "10% off your first order",
+    "offer_code": "FIRSTLAYER",
+    "offer_end_date": "2026-12-31",
+    "offer_end_label": "Ends 31 Dec",
+    "offer_terms": "One use per customer. Ends 31 Dec 2026. Unsubscribe anytime.",
+    "offer_in_announcement": true,
+    "instagram_dm_url": "https://ig.me/m/plymakes"
+  },
+  "presets": {
+    "Default": {
+      "free_shipping_threshold": 35,
+      "delivery_price": 5,
+      "delivery_min_days": 2,
+      "delivery_max_days": 4,
+      "payment_note": "Cash on delivery",
+      "whatsapp_greeting": "Hello Ply, I'd like to order",
+      "instagram_url": "https://www.instagram.com/plymakes/"
+    }
+  }
+}

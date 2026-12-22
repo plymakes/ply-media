@@ -1,0 +1,21 @@
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "announcement": {
+      "type": "announcement-bar",
+      "settings": {
+        "text": "Cash on delivery · Free delivery from $35",
+        "link": ""
+      }
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "menu": "main-menu-v2",
+        "logo_height": 38
+      }
+    }
+  },
+  "order": ["announcement", "header"]
+}

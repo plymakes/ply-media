@@ -1,0 +1,105 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "heading": "",
+        "open_first": true,
+        "structured_data": true
+      },
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Do you deliver everywhere in Lebanon?",
+            "answer": "<p>Yes. Delivery takes 2 to 4 days and costs $5, free on orders from $35.</p>"
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "How do I pay?",
+            "answer": "<p>In cash when your order arrives, in US dollars. You don't need an account to order.</p>"
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "How fast do you send my order?",
+            "answer": "<p>Pieces in stock leave the same day. We get in touch to confirm your order first.</p>"
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Do the lids screw on?",
+            "answer": "<p>Yes. The Pleat Jewellery Pot, the Tuck Travel Box and the Shuttle Toothbrush Case all have lids that screw on in about two turns. They stay shut in a bag and don’t wear out like a click lid.</p>"
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Is the Tuck Travel Box watertight?",
+            "answer": "<p>Not fully. The lid keeps the soap in, but let a wet bar drip for a minute before you close it. Its slatted floor keeps the bar off the bottom.</p>"
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Which toothbrush fits the Shuttle?",
+            "answer": "<p>A manual toothbrush up to about 20 cm long and 2.4 cm wide. Electric toothbrushes don’t fit. The cap has four small vents so the brush can dry.</p>"
+          }
+        },
+        "q7": {
+          "type": "question",
+          "settings": {
+            "question": "What is 3D printing, and is it safe at home?",
+            "answer": "<p>Our printer builds each piece from thin layers of matte PLA, a plant-based plastic, a fraction of a millimetre at a time. The pieces are safe to use around the home. Keep them out of hot cars, strong summer sun and the dishwasher, where the plastic can soften.</p>"
+          }
+        },
+        "q8": {
+          "type": "question",
+          "settings": {
+            "question": "Can I get another colour or my own design?",
+            "answer": "<p>Not on the site yet. Send us a DM on Instagram and we'll tell you what we can make.</p>"
+          }
+        },
+        "q9": {
+          "type": "question",
+          "settings": {
+            "question": "What if something arrives damaged?",
+            "answer": "<p>Send us a photo by Instagram DM within 48 hours of delivery and we print you a new one, free. No need to send the broken piece back.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7",
+        "q9",
+        "q8"
+      ]
+    },
+    "whatsapp": {
+      "type": "whatsapp-band",
+      "settings": {
+        "heading": "Still have a question?",
+        "text": "Send us a DM on Instagram. We usually reply the same day.",
+        "button": "Send us a DM"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "faq",
+    "whatsapp"
+  ]
+}

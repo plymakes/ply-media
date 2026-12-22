@@ -1,0 +1,276 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "eyebrow": "Ply Makes · 3D-printed in Lebanon",
+        "heading": "Ribbed pieces for the bathroom, the bedside and the bag, <em>printed</em> in Lebanon.",
+        "text": "A soap dish, a jewellery pot, a travel box and a toothbrush case, in three calm colours. Every lid screws on. From $12.",
+        "button_label": "Shop the pieces",
+        "button_link": "/#shop",
+        "show_whatsapp": true,
+        "note": "Cash on delivery · Free delivery from $35",
+        "arabic_line": "",
+        "image": "shopify://shop_images/ply-hero-four-pieces.jpg",
+        "image_product": "loom-soap-dish",
+        "image_caption": "3D render · photos coming soon"
+      }
+    },
+    "trust": {
+      "type": "trust-bar",
+      "blocks": {
+        "trust-1": {
+          "type": "item",
+          "settings": {
+            "title": "Made in Lebanon",
+            "text": "Drawn and printed by Ply"
+          }
+        },
+        "trust-2": {
+          "type": "item",
+          "settings": {
+            "title": "Lids that screw on",
+            "text": "They stay shut and don’t crack"
+          }
+        },
+        "trust-3": {
+          "type": "item",
+          "settings": {
+            "title": "Delivered in 2 to 4 days",
+            "text": "Anywhere in Lebanon, free from $35"
+          }
+        },
+        "trust-4": {
+          "type": "item",
+          "settings": {
+            "title": "Cash on delivery",
+            "text": "Pay the courier when it arrives"
+          }
+        }
+      },
+      "block_order": [
+        "trust-1",
+        "trust-2",
+        "trust-3",
+        "trust-4"
+      ]
+    },
+    "products": {
+      "type": "featured-products",
+      "settings": {
+        "eyebrow": "The first collection",
+        "heading": "Our first pieces.",
+        "text": "The Loom Soap Dish, the Pleat Jewellery Pot, the Tuck Travel Box and the Shuttle Toothbrush Case, in Ivory White, Charcoal or Desert Tan. Pick a colour and add it straight to your cart.",
+        "products": [
+          "loom-soap-dish",
+          "pleat-jewellery-pot",
+          "tuck-travel-box",
+          "shuttle-toothbrush-case"
+        ],
+        "limit": 4
+      }
+    },
+    "drainage": {
+      "type": "image-points",
+      "settings": {
+        "image": "shopify://shop_images/ply-tuck-floor.jpg",
+        "eyebrow": "Small details",
+        "heading": "Made to close properly.",
+        "text": "Travel pieces should stay shut in a bag and still let things dry. So every lid screws on, and the insides drain or breathe.",
+        "note": "The Tuck Travel Box, open. Images are 3D renders; photos of the first prints are coming soon.",
+        "button_label": "Shop the pieces",
+        "button_link": "/#shop",
+        "band": "raised",
+        "anchor": "details"
+      },
+      "blocks": {
+        "p1": {
+          "type": "point",
+          "settings": {
+            "title": "Lids that screw on",
+            "text": "About two turns and the lid stays shut, in a bag or on a shelf. No click to wear out or crack."
+          }
+        },
+        "p2": {
+          "type": "point",
+          "settings": {
+            "title": "A floor that drains",
+            "text": "Slim slats lift a wet bar off the bottom of the Tuck Travel Box, so it isn’t sitting in water."
+          }
+        },
+        "p3": {
+          "type": "point",
+          "settings": {
+            "title": "A cap that breathes",
+            "text": "Four small vents in the Shuttle’s cap let your toothbrush dry on the way."
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    "motifs": {
+      "type": "motifs",
+      "settings": {
+        "eyebrow": "About Ply",
+        "heading": "A small 3D-printing studio in Lebanon.",
+        "text": "<p>We draw every shape ourselves and print it layer by layer, 0.2 mm at a time, then check and pack each piece by hand. The fine lines are part of the texture.</p>",
+        "link_label": "More about Ply",
+        "link": "shopify://pages/about"
+      },
+      "blocks": {
+        "motif-rib": {
+          "type": "motif",
+          "settings": {
+            "drawing": "rib",
+            "style": "light",
+            "title": "Ribs",
+            "text": "Soft ribs all the way round, on every piece. They catch the light and hide the print lines."
+          }
+        },
+        "motif-arch": {
+          "type": "motif",
+          "settings": {
+            "drawing": "arch",
+            "style": "dark",
+            "title": "Made in Lebanon",
+            "text": "Drawn, printed, checked and packed by one family, a few pieces at a time."
+          }
+        }
+      },
+      "block_order": [
+        "motif-rib",
+        "motif-arch"
+      ]
+    },
+    "steps": {
+      "type": "steps",
+      "settings": {
+        "heading": "From our printer to your door."
+      },
+      "blocks": {
+        "step-1": {
+          "type": "step",
+          "settings": {
+            "title": "Order here or by Instagram DM",
+            "text": "No account needed. Just your name, phone and address."
+          }
+        },
+        "step-2": {
+          "type": "step",
+          "settings": {
+            "title": "We pack it the same day",
+            "text": "Every piece is checked and wrapped by hand in Lebanon."
+          }
+        },
+        "step-3": {
+          "type": "step",
+          "settings": {
+            "title": "At your door in 2 to 4 days",
+            "text": "Pay the courier in cash when it arrives. Delivery is $5, free from $35."
+          }
+        }
+      },
+      "block_order": [
+        "step-1",
+        "step-2",
+        "step-3"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "heading": "Questions",
+        "open_first": true,
+        "structured_data": false
+      },
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Do you deliver everywhere in Lebanon?",
+            "answer": "<p>Yes. Delivery takes 2 to 4 days and costs $5, free on orders from $35.</p>"
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "How do I pay?",
+            "answer": "<p>In cash when your order arrives. You don't need an account to order.</p>"
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Do the lids screw on?",
+            "answer": "<p>Yes. Every lid screws on in about two turns, so it stays shut in a bag and doesn’t wear out like a click lid.</p>"
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Is the Tuck Travel Box watertight?",
+            "answer": "<p>Not fully. The lid keeps the soap in, but let a wet bar drip for a minute before you close it.</p>"
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Which toothbrush fits the Shuttle?",
+            "answer": "<p>A manual toothbrush up to about 20 cm long and 2.4 cm wide. Electric toothbrushes don’t fit.</p>"
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "What if something arrives damaged?",
+            "answer": "<p>Send us a photo by Instagram DM within 48 hours of delivery and we print you a new one, free. No need to send the broken piece back.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    "whatsapp": {
+      "type": "whatsapp-band",
+      "settings": {
+        "heading": "Rather order by message?",
+        "text": "Send us a DM on Instagram with the piece and colour, and we take it from there.",
+        "button": "Send us a DM"
+      }
+    },
+    "join": {
+      "type": "join-list",
+      "settings": {
+        "background": "clay",
+        "kicker": "The First Layer",
+        "heading_offer": "10% off your first order.",
+        "text_offer": "Join the list for new pieces and restocks before everyone else, plus 10% off your first order. One email a month, no spam.",
+        "heading": "New pieces, first.",
+        "text": "Join the list for new pieces and restocks before everyone else. One email a month, no spam.",
+        "label": "Your email",
+        "button": "Join the list"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "products",
+    "drainage",
+    "motifs",
+    "steps",
+    "join",
+    "faq",
+    "whatsapp"
+  ]
+}
